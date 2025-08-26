@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+    <defs>
+        <linearGradient id="cloudGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0078d7" stop-opacity="0.8"/>
+            <stop offset="100%" stop-color="#0078d7" stop-opacity="0.2"/>
+        </linearGradient>
+    </defs>
+    <rect width="800" height="600" fill="transparent"/>
+    <g transform="translate(100, 100)">
+        <!-- Cloud shape -->
+        <path d="M500,200 C500,120 450,80 380,80 C350,30 300,10 250,10 C180,10 130,60 120,120 C70,130 30,170 30,220 C30,280 80,330 140,330 L460,330 C520,330 570,280 570,220 C570,170 540,130 500,200 Z" fill="url(#cloudGradient)" stroke="#0078d7" stroke-width="2"/>
+        
+        <!-- Server icons -->
+        <rect x="180" y="150" width="60" height="100" rx="5" fill="#fff" stroke="#0078d7" stroke-width="2"/>
+        <rect x="190" y="160" width="40" height="10" rx="2" fill="#0078d7"/>
+        <rect x="190" y="180" width="40" height="10" rx="2" fill="#0078d7"/>
+        <rect x="190" y="200" width="40" height="10" rx="2" fill="#0078d7"/>
+        
+        <rect x="280" y="150" width="60" height="100" rx="5" fill="#fff" stroke="#0078d7" stroke-width="2"/>
+        <rect x="290" y="160" width="40" height="10" rx="2" fill="#0078d7"/>
+        <rect x="290" y="180" width="40" height="10" rx="2" fill="#0078d7"/>
+        <rect x="290" y="200" width="40" height="10" rx="2" fill="#0078d7"/>
+        
+        <rect x="380" y="150" width="60" height="100" rx="5" fill="#fff" stroke="#0078d7" stroke-width="2"/>
+        <rect x="390" y="160" width="40" height="10" rx="2" fill="#0078d7"/>
+        <rect x="390" y="180" width="40" height="10" rx="2" fill="#0078d7"/>
+        <rect x="390" y="200" width="40" height="10" rx="2" fill="#0078d7"/>
+        
+        <!-- Connection lines -->
+        <path d="M210,250 L210,280 L410,280 L410,250" stroke="#0078d7" stroke-width="2" fill="none"/>
+        <path d="M310,250 L310,280" stroke="#0078d7" stroke-width="2" fill="none"/>
+        
+        <!-- Data symbols -->
+        <circle cx="210" cy="280" r="5" fill="#ff9900"/>
+        <circle cx="310" cy="280" r="5" fill="#ff9900"/>
+        <circle cx="410" cy="280" r="5" fill="#ff9900"/>
+    </g>
+</svg>

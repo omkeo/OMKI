@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+    <rect width="800" height="600" fill="transparent"/>
+    <g transform="translate(100, 100)">
+        <!-- Manufacturing background -->
+        <circle cx="300" cy="200" r="150" fill="#f5f7fa" stroke="#0078d7" stroke-width="2"/>
+        
+        <!-- Factory icon -->
+        <path d="M200,150 L200,300 L400,300 L400,150 L350,150 L350,200 L300,150 L300,200 L250,150 Z" fill="#fff" stroke="#0078d7" stroke-width="2"/>
+        <rect x="220" y="250" width="30" height="50" fill="#0078d7" opacity="0.3"/>
+        <rect x="270" y="250" width="30" height="50" fill="#0078d7" opacity="0.3"/>
+        <rect x="320" y="250" width="30" height="50" fill="#0078d7" opacity="0.3"/>
+        <rect x="370" y="250" width="30" height="50" fill="#0078d7" opacity="0.3"/>
+        <rect x="220" y="200" width="160" height="30" fill="#0078d7" opacity="0.3"/>
+        
+        <!-- Gears -->
+        <circle cx="230" cy="130" r="25" fill="#0078d7" opacity="0.8"/>
+        <circle cx="230" cy="130" r="15" fill="#fff"/>
+        <path d="M230,105 L230,95 M245,115 L255,105 M245,145 L255,155 M230,155 L230,165 M215,145 L205,155 M215,115 L205,105" stroke="#0078d7" stroke-width="5" stroke-linecap="round"/>
+        
+        <circle cx="370" cy="130" r="25" fill="#0078d7" opacity="0.8"/>
+        <circle cx="370" cy="130" r="15" fill="#fff"/>
+        <path d="M370,105 L370,95 M385,115 L395,105 M385,145 L395,155 M370,155 L370,165 M355,145 L345,155 M355,115 L345,105" stroke="#0078d7" stroke-width="5" stroke-linecap="round"/>
+        
+        <!-- Cloud connection -->
+        <path d="M400,120 C400,100 385,85 365,85 C355,70 335,65 320,70 C300,60 275,65 265,85 C245,85 230,100 230,120 C230,140 245,155 265,155 L365,155 C385,155 400,140 400,120 Z" fill="#fff" stroke="#0078d7" stroke-width="2" opacity="0.7"/>
+        
+        <!-- IoT connection -->
+        <path d="M300,200 Q350,180 400,200 Q350,220 300,200" stroke="#ff9900" stroke-width="2" fill="#ff9900" fill-opacity="0.2"/>
+        <circle cx="300" cy="200" r="5" fill="#ff9900"/>
+        <circle cx="400" cy="200" r="5" fill="#ff9900"/>
+    </g>
+</svg>
